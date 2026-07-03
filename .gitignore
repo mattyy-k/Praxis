@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+venv/
+*.zip
+*.mp4
+build/
+dist/
+.venv/
+build/
+__pycache__/
+*.pyc
+.pytest_cache
